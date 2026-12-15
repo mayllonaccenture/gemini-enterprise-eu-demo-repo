@@ -21,6 +21,9 @@ gemini-enterprise-eu-demo/
 │   │   ├── __init__.py
 │   │   ├── agent.py
 │   │   └── requirements.txt
+│   ├── vendor_guardian_adk/               # ADK orchestrator: MCP toolset + specialist + policy grounding
+│   │   ├── agent.py, auth.py              # root agent; Cloud Run ID-token provider (cached, refreshed)
+│   │   └── test_offline.py, test_runner.py  # offline pytest; live InMemoryRunner test
 │   └── sanctions_guard_agent/             # Specialist A2A / ADK sub-agent (Cloud Shell Editor / Gemini Code Assist)
 │       ├── __init__.py
 │       ├── agent.py

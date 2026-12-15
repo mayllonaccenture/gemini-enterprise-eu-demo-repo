@@ -6,3 +6,5 @@ venv/
 .env
 .adk/
 .DS_Store
+
+backup/
