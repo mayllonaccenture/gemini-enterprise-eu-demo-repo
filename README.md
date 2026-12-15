@@ -21,7 +21,7 @@ gemini-enterprise-eu-demo/
 │   │   ├── __init__.py
 │   │   ├── agent.py
 │   │   └── requirements.txt
-│   └── sanctions_guard_agent/             # Specialist A2A / Antigravity sub-agent
+│   └── sanctions_guard_agent/             # Specialist A2A / ADK sub-agent (Cloud Shell Editor / Gemini Code Assist)
 │       ├── __init__.py
 │       ├── agent.py
 │       └── test_runner.py
@@ -48,4 +48,4 @@ gemini-enterprise-eu-demo/
    export REGION="europe-west1"
    export MULTI_REGION="eu"
    ```
-2. Follow the step-by-step instructions in [`CHEATSHEET.md`](./CHEATSHEET.md) to deploy the MCP server, upload the grounding docs to GCS, run the ADK agents, and present the interactive deck in `presentation/index.html`.
+2. Follow the step-by-step instructions in [`CHEATSHEET.md`](./CHEATSHEET.md) to deploy the MCP server, upload the grounding docs to GCS, run the ADK agents in Cloud Shell, and present the interactive deck in `presentation/index.html`.

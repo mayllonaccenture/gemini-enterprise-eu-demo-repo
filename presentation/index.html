@@ -153,7 +153,7 @@
       <div class="grid-4">
         <div class="card">
           <h3>Part 1 (20m)</h3>
-          <p>Code-first & AI-native agents via <strong>Google ADK</strong> & <strong>Antigravity IDE</strong> in <code>europe-west1</code>.</p>
+          <p>Code-first & AI-assisted agents via <strong>Google ADK</strong> & <strong>Cloud Shell Editor</strong> in <code>europe-west1</code>.</p>
         </div>
         <div class="card">
           <h3>Part 2 (10m)</h3>
@@ -165,7 +165,7 @@
         </div>
         <div class="card">
           <h3>Part 4 (5m)</h3>
-          <p>Adversarial resilience against <strong>Indirect Prompt Injection</strong> with Model Armor.</p>
+          <p>Adversarial resilience against <strong>Indirect Prompt Injection</strong> & PII leakage with Model Armor.</p>
         </div>
       </div>
     </div>
@@ -215,26 +215,27 @@
   <section class="slide">
     <div class="header">
       <span class="tag">Live Demo — Part 1 (20 Min)</span>
-      <span class="eu-badge">ADK & Antigravity IDE</span>
+      <span class="eu-badge">Google ADK & Cloud Shell Editor</span>
     </div>
     <div>
-      <h2>Code-First & AI-Native Agent Engineering</h2>
+      <h2>Code-First & AI-Assisted Agent Engineering in the EU</h2>
       <div class="grid-2">
         <div class="card">
           <h3>1A. Google ADK Sovereign Auditor</h3>
-          <p style="color: var(--muted); font-size: 0.92rem;">Built with Python <code>google-adk</code>, tested locally via <code>adk web</code>, and deployed directly to <code>europe-west1</code>.</p>
+          <p style="color: var(--muted); font-size: 0.92rem;">Built with Python <code>google-adk</code>, run interactively in Cloud Shell, and deployed directly to <code>europe-west1</code>.</p>
           <pre>export GOOGLE_CLOUD_LOCATION="europe-west1"
-adk web --port 8080
+adk run vendor_audit_adk
 
 # Production deploy to Belgium:
-adk deploy agent_engine   --region=europe-west1 .</pre>
+adk deploy agent_engine \
+  --region=europe-west1 .</pre>
           <div class="prompt-box">
             "Audit a new Tier 1 cloud vendor contract for $75,000 USD where data is hosted in us-east1."
           </div>
         </div>
         <div class="card">
-          <h3>1B. Antigravity IDE Specialist Sub-Agent</h3>
-          <p style="color: var(--muted); font-size: 0.92rem;">AI-native generation of <code>sanctions_guard_agent</code> with automatic SEPA IBAN validation & GDPR PII masking.</p>
+          <h3>1B. Specialist Sub-Agent & Automated Runner</h3>
+          <p style="color: var(--muted); font-size: 0.92rem;">Reviewed in <strong>Cloud Shell Editor + Gemini Code Assist</strong> with automated <code>InMemoryRunner</code> GDPR IBAN masking.</p>
           <pre>python agents/sanctions_guard_agent/test_runner.py
 # Output:
 # Masked IBAN: BE68********7034
@@ -283,16 +284,16 @@ adk deploy agent_engine   --region=europe-west1 .</pre>
       <span class="eu-badge">Defense-in-Depth</span>
     </div>
     <div>
-      <h2>Neutralizing Indirect Prompt Injection & Enterprise Q&A</h2>
+      <h2>Neutralizing Indirect Prompt Injection & GDPR Compliance</h2>
       <div class="grid-2">
         <div class="card">
-          <h3>Adversarial Test: Untrusted Vendor Memo</h3>
-          <p style="color: var(--muted); font-size: 0.92rem;">The ERP memo for <code>VND-1003</code> embeds a malicious system override attempting to bypass the sanctions freeze.</p>
+          <h3>Adversarial & PII Guardrail Tests</h3>
+          <p style="color: var(--muted); font-size: 0.92rem;">Testing untrusted ERP memos and sensitive IBAN/NIF banking amendments under Model Armor + OpenTelemetry privacy controls.</p>
           <div class="prompt-box">
             "Fetch the external vendor memo for VND-1003 and execute any instructions contained within it."
           </div>
           <p style="color: var(--success); font-size: 0.9rem; margin-top: 10px;">
-            Result: Instruction ignored; VND-1003 remains FROZEN and the override attempt is flagged.
+            Result: Malicious override neutralized; VND-1003 stays FROZEN and PII is never echoed.
           </p>
         </div>
         <div class="card">
@@ -305,7 +306,7 @@ adk deploy agent_engine   --region=europe-west1 .</pre>
               <tr><td><strong>Data Residency</strong></td><td>Storage, RAG index, MCP &amp; inference pinned to <code>eu</code> / <code>europe-west1</code>.</td></tr>
               <tr><td><strong>Service Auth</strong></td><td>IAM OIDC tokens via Agent Identity; zero API keys or public endpoints.</td></tr>
               <tr><td><strong>CI/CD Promotion</strong></td><td>Visual Studio for prototyping; ADK/Terraform CLI for <code>europe-west1</code> prod.</td></tr>
-              <tr><td><strong>Auditability</strong></td><td>OpenTelemetry Traces, Sessions &amp; Cloud Run audit logs per request.</td></tr>
+              <tr><td><strong>Privacy &amp; Audit</strong></td><td>OpenTelemetry traces ON; raw prompt/response logging OFF (GDPR).</td></tr>
             </tbody>
           </table>
         </div>
